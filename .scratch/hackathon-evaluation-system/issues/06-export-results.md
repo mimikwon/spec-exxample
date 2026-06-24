@@ -22,6 +22,27 @@ Blocked by: 03-evaluator-input.md
 - [ ] 다운로드 파일명: hackathon-evaluation-2026-07-15.json 등 (날짜 포함)
 - [ ] XLSX 라이브러리 선택 및 설치 (예: SheetJS, exceljs)
 
+## 구현 사항
+
+### 완료된 항목
+- ✅ API: GET /api/export/json (JSON 형식)
+- ✅ API: GET /api/export/xlsx (CSV 형식, Excel 호환)
+- ✅ UI: /admin의 "결과 내보내기" 탭
+- ✅ UI: [JSON 다운로드], [CSV 다운로드] 버튼
+- ✅ 다운로드 파일명: 날짜 포함 (hackathon-evaluation-YYYY-MM-DD)
+- ✅ JSON 응답: { teams: [...], exported_at }
+- ✅ CSV 응답: 팀별 심사위원별 점수 + 합계 + 최종 순위
+
+### 파일
+- `pages/api/export/json.ts` - JSON 내보내기 API
+- `pages/api/export/xlsx.ts` - CSV 내보내기 API
+
+### 기능
+- JSON: 구조화된 평가 데이터
+- CSV: Excel 호환 형식
+- 자동 파일명 생성 (날짜 포함)
+- BOM 인코딩 (Excel UTF-8 정상 인식)
+
 ## Comments
 
 User Stories: 21-23
