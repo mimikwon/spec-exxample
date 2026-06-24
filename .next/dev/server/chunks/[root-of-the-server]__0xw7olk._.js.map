@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 16, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/kimhyunchul/workspaces/nh_day2/spec_exxample/pages/api/health.ts"],"sourcesContent":["import { NextApiRequest, NextApiResponse } from \"next\";\n\nexport default function handler(req: NextApiRequest, res: NextApiResponse) {\n  if (req.method !== \"GET\") {\n    return res.status(405).json({ error: \"Method not allowed\" });\n  }\n\n  res.status(200).json({ status: \"ok\", timestamp: new Date().toISOString() });\n}\n"],"names":["handler","req","res","method","status","json","error","timestamp","Date","toISOString"],"mappings":";;;;AAEe,SAASA,QAAQC,GAAmB,EAAEC,GAAoB;IACvE,IAAID,IAAIE,MAAM,KAAK,OAAO;QACxB,OAAOD,IAAIE,MAAM,CAAC,KAAKC,IAAI,CAAC;YAAEC,OAAO;QAAqB;IAC5D;IAEAJ,IAAIE,MAAM,CAAC,KAAKC,IAAI,CAAC;QAAED,QAAQ;QAAMG,WAAW,IAAIC,OAAOC,WAAW;IAAG;AAC3E"}}]
+}

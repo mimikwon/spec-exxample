@@ -1,5 +1,5 @@
 import { NextApiRequest, NextApiResponse } from "next";
-import { supabaseServer } from "@/lib/supabase";
+import { supabaseServer, isSupabaseConfigured } from "@/lib/supabase";
 import type {
   GetEvaluationItemsResponse,
   CreateEvaluationItemRequest,
@@ -7,22 +7,60 @@ import type {
   ApiErrorResponse,
 } from "@/lib/types";
 
+// Mock data for development
+const mockEvaluationItems = [
+  {
+    id: "item_1",
+    name: "창의성",
+    max_score: 30,
+    order: 1,
+    created_at: new Date().toISOString(),
+    updated_at: new Date().toISOString(),
+  },
+  {
+    id: "item_2",
+    name: "기술력",
+    max_score: 40,
+    order: 2,
+    created_at: new Date().toISOString(),
+    updated_at: new Date().toISOString(),
+  },
+  {
+    id: "item_3",
+    name: "완성도",
+    max_score: 20,
+    order: 3,
+    created_at: new Date().toISOString(),
+    updated_at: new Date().toISOString(),
+  },
+  {
+    id: "item_4",
+    name: "발표력",
+    max_score: 10,
+    order: 4,
+    created_at: new Date().toISOString(),
+    updated_at: new Date().toISOString(),
+  },
+];
+
 export default async function handler(
   req: NextApiRequest,
   res: NextApiResponse<GetEvaluationItemsResponse | CreateEvaluationItemRequest | ApiErrorResponse>
 ) {
   const client = supabaseServer;
-  if (!client) {
-    return res.status(500).json({
+  const hasSupa = isSupabaseConfigured;
+
+  if (!hasSupa && req.method !== "GET") {
+    return res.status(503).json({
       error: "InternalServerError",
-      message: "Server configuration error",
+      message: "Supabase not configured. GET requests only in mock mode.",
     });
   }
 
   try {
     switch (req.method) {
       case "GET":
-        return handleGet(client, res);
+        return handleGet(client, res, hasSupa);
       case "POST":
         return handlePost(client, req.body, res);
       case "PUT":
@@ -44,7 +82,16 @@ export default async function handler(
   }
 }
 
-async function handleGet(client: any, res: NextApiResponse) {
+async function handleGet(client: any, res: NextApiResponse, hasSupa: boolean) {
+  // Mock mode (no Supabase)
+  if (!hasSupa) {
+    const total_score = mockEvaluationItems.reduce((sum, item) => sum + item.max_score, 0);
+    return res.status(200).json({
+      items: mockEvaluationItems,
+      total_score,
+    });
+  }
+
   const { data, error } = await client.from("evaluation_items").select("*").order("order");
 
   if (error) {

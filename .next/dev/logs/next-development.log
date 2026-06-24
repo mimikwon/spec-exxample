@@ -1,0 +1,21 @@
+{"timestamp":"00:00:03.428","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:03.429","source":"Server","level":"LOG","message":"  We detected TypeScript in your project and reconfigured your tsconfig.json file for you."}
+{"timestamp":"00:00:03.429","source":"Server","level":"LOG","message":"  The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:\n"}
+{"timestamp":"00:00:03.429","source":"Server","level":"LOG","message":"  \t- allowJs was set to true"}
+{"timestamp":"00:00:03.429","source":"Server","level":"LOG","message":"  \t- incremental was set to true"}
+{"timestamp":"00:00:03.429","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:03.429","source":"Server","level":"LOG","message":"  The following mandatory changes were made to your tsconfig.json:\n"}
+{"timestamp":"00:00:03.430","source":"Server","level":"LOG","message":"  \t- isolatedModules was set to true (requirement for SWC / Babel)"}
+{"timestamp":"00:00:03.430","source":"Server","level":"LOG","message":"  \t- jsx was set to react-jsx (next.js uses the React automatic runtime)"}
+{"timestamp":"00:00:03.430","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:03.884","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:47.636","source":"Server","level":"ERROR","message":"⨯ Error: Missing Supabase environment variables"}
+{"timestamp":"00:00:51.312","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Missing Supabase environment variables"}
+{"timestamp":"00:00:51.325","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Missing Supabase environment variables\\n    at <unknown> (lib/supabase.ts:8:9)\\n   6 |\\n   7 | if (!supabaseUrl || !supabaseAnonKey) {\\n>  8 |   throw new Error(\\\"Missing Supabase environment variables\\\");\\n     |         ^\\n   9 | }\\n  10 |\\n  11 | // Client-side Supabase client (with anon key)\""}
+{"timestamp":"00:00:51.325","source":"Browser","level":"ERROR","message":"Uncaught Error: Missing Supabase environment variables\n    at <unknown> (lib/supabase.ts:8:9)\n   6 |\n   7 | if (!supabaseUrl || !supabaseAnonKey) {\n>  8 |   throw new Error(\"Missing Supabase environment variables\");\n     |         ^\n   9 | }\n  10 |\n  11 | // Client-side Supabase client (with anon key)"}
+{"timestamp":"00:01:32.151","source":"Server","level":"WARN","message":"[Supabase] Environment variables not configured. Using mock mode for development."}
+{"timestamp":"00:01:32.164","source":"Server","level":"ERROR","message":"⨯ Error: supabaseUrl is required."}
+{"timestamp":"00:01:32.359","source":"Browser","level":"ERROR","message":"uncaughtError: Error: supabaseUrl is required."}
+{"timestamp":"00:01:32.369","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: supabaseUrl is required.\\n    at <unknown> (lib/supabase.ts:16:43)\\n  14 |\\n  15 | // Client-side Supabase client (with anon key)\\n> 16 | export const supabaseClient = createClient(supabaseUrl, supabaseAnonKey);\\n     |                                           ^\\n  17 |\\n  18 | // Server-side Supabase client (with service role key)\\n  19 | export const supabaseServer =\""}
+{"timestamp":"00:01:32.369","source":"Browser","level":"ERROR","message":"Uncaught Error: supabaseUrl is required.\n    at <unknown> (lib/supabase.ts:16:43)\n  14 |\n  15 | // Client-side Supabase client (with anon key)\n> 16 | export const supabaseClient = createClient(supabaseUrl, supabaseAnonKey);\n     |                                           ^\n  17 |\n  18 | // Server-side Supabase client (with service role key)\n  19 | export const supabaseServer ="}
+{"timestamp":"00:01:36.825","source":"Server","level":"WARN","message":"[Supabase] Environment variables not configured. Using mock mode for development."}
