@@ -1,11 +1,17 @@
 import { useEffect } from "react";
-import { supabaseClient } from "@/lib/supabase";
+import { supabaseClient, isSupabaseConfigured } from "@/lib/supabase";
 
 export function useRealtimeSubscription(
   tables: string[],
   onUpdate: () => void
 ) {
   useEffect(() => {
+    // Skip if Supabase not configured
+    if (!isSupabaseConfigured || !supabaseClient) {
+      console.log("[Realtime] Supabase not configured. Skipping Realtime subscriptions.");
+      return;
+    }
+
     const subscriptions = tables.map((table) => {
       return supabaseClient
         .channel(`public:${table}`)
@@ -30,9 +36,11 @@ export function useRealtimeSubscription(
     });
 
     return () => {
-      subscriptions.forEach((sub) => {
-        supabaseClient.removeChannel(sub);
-      });
+      if (supabaseClient) {
+        subscriptions.forEach((sub) => {
+          supabaseClient.removeChannel(sub);
+        });
+      }
     };
   }, [tables, onUpdate]);
 }
