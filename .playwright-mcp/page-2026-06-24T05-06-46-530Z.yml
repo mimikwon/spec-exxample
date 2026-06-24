@@ -1,0 +1,436 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - generic:
+      - link "주요 콘텐츠로 이동" [ref=e2] [cursor=pointer]
+      - link "접근성 도움말" [ref=e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=ko
+  - generic [ref=e8]:
+    - search [ref=e9]:
+      - generic [ref=e12]:
+        - link "Google 홈으로 이동" [ref=e13] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=ko&ictx=0&sa=X&ved=0ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0QpYkNCAw
+          - img "Google 홈으로 이동" [ref=e14]
+        - generic [ref=e15]:
+          - combobox "검색" [ref=e18]: 농협정보시스템 농협정보시스템
+          - generic [ref=e19]:
+            - button "지우기" [ref=e21] [cursor=pointer]:
+              - img [ref=e23]
+            - generic [ref=e26]:
+              - button "입력 도구" [ref=e27] [cursor=pointer]:
+                - img [ref=e29]
+              - button "음성 검색" [ref=e31] [cursor=pointer]:
+                - img [ref=e32]
+              - button "이미지로 검색" [ref=e34] [cursor=pointer]:
+                - img [ref=e35]
+        - button "검색" [ref=e37] [cursor=pointer]:
+          - img [ref=e40]
+    - generic [ref=e42]:
+      - button "설정" [ref=e44] [cursor=pointer]:
+        - img [ref=e47]
+      - button "공유" [ref=e50] [cursor=pointer]:
+        - img [ref=e54]
+      - generic [ref=e56]:
+        - button "Google 앱" [ref=e58] [cursor=pointer]:
+          - img [ref=e59]
+        - link "로그인" [ref=e63] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=ko&passive=true&continue=https://www.google.com/search%3Fq%3D%25EB%2586%258D%25ED%2598%2591%25EC%25A0%2595%25EB%25B3%25B4%25EC%258B%259C%25EC%258A%25A4%25ED%2585%259C%26sca_esv%3De43a3ddc6f999d2a%26source%3Dhp%26ei%3Du2U7aoPLL5fl2roPh-Do2QU%26iflsig%3DABILxe8AAAAAajtzy8iAm-YBkwyJkwIR9hb_027tNCKY%26ved%3D0ahUKEwjDlNKojZ-VAxWXslYBHQcwOlsQ4dUDCDE%26uact%3D5%26oq%3D%25EB%2586%258D%25ED%2598%2591%25EC%25A0%2595%25EB%25B3%25B4%25EC%258B%259C%25EC%258A%25A4%25ED%2585%259C%26gs_lp%3DEgdnd3Mtd2l6IhXrho3tmJHsoJXrs7Tsi5zsiqTthZwyCxAuGIAEGMcBGK8BMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBBAAGB5I7YkBUABYAHAAeACQAQCYAW-gAW-qAQMwLjG4AQPIAQD4AQGYAgGgAoEBmAMAkgcDMC4xoAf-CLIHAzAuMbgHgQHCBwMzLTHIBwyACAE%26sclient%3Dgws-wiz%26sei%3D5WU7aub3DbXY1e8P2NvG-QQ&ec=futura_srp_og_si_72236_p
+  - generic [ref=e65]:
+    - navigation [ref=e71]:
+      - generic [ref=e77]:
+        - list [ref=e78]:
+          - listitem [ref=e79]:
+            - link "AI 모드" [ref=e82] [cursor=pointer]:
+              - /url: /search?q=%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C&sca_esv=e43a3ddc6f999d2a&udm=50&source=hp&fbs=ABfTbFUgt-aXEFkBhPo84x72c1XoLHFs6TcISYM3FayWAWWA79YpAo9J0bSAl93sasSb-hgWXcTpckRyhh4upS9rSvub4dyk1nLaV8dDmdARd68ZpDyFhmZNCDcSYQlZrt_ec3KO2Avv9OhlzLtLwIrkxQeL0Fja9wZeIi1UA_NVXpTM3F5zF_C7nUVbwkN-JqZgSu_hcGVzDItQu8j5aVVxTkO8OH6naWlmVfXXp-DoGMaY7rQ6VZo&aep=1&ntc=1&sa=X&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Q2J8OegQICBAD
+              - generic [ref=e85]: AI 모드
+          - listitem [ref=e86]:
+            - link "전체" [disabled] [ref=e87]:
+              - generic [ref=e89]: 전체
+          - listitem [ref=e90]:
+            - link "이미지" [ref=e91] [cursor=pointer]:
+              - /url: /search?sca_esv=e43a3ddc6f999d2a&udm=2&fbs=ABfTbFUgt-aXEFkBhPo84x72c1XoLHFs6TcISYM3FayWAWWA79YpAo9J0bSAl93sasSb-hgWXcTpckRyhh4upS9rSvub4dyk1nLaV8dDmdARd68ZpDyFhmZNCDcSYQlZrt_ec3KO2Avv9OhlzLtLwIrkxQeL0Fja9wZeIi1UA_NVXpTM3F5zF_C7nUVbwkN-JqZgSu_hcGVzDItQu8j5aVVxTkO8OH6naWlmVfXXp-DoGMaY7rQ6VZo&q=%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C&sa=X&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0QtKgLegQIERAB
+              - generic [ref=e93]: 이미지
+          - listitem [ref=e94]:
+            - link "뉴스" [ref=e95] [cursor=pointer]:
+              - /url: /search?sca_esv=e43a3ddc6f999d2a&q=%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C&tbm=nws&source=lnms&fbs=ABfTbFUgt-aXEFkBhPo84x72c1XoLHFs6TcISYM3FayWAWWA79YpAo9J0bSAl93sasSb-hgWXcTpckRyhh4upS9rSvub4dyk1nLaV8dDmdARd68ZpDyFhmZNCDcSYQlZrt_ec3KO2Avv9OhlzLtLwIrkxQeL0Fja9wZeIi1UA_NVXpTM3F5zF_C7nUVbwkN-JqZgSu_hcGVzDItQu8j5aVVxTkO8OH6naWlmVfXXp-DoGMaY7rQ6VZo&sa=X&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Q0pQJegQIDhAB
+              - generic [ref=e97]: 뉴스
+          - listitem [ref=e98]:
+            - link "동영상" [ref=e99] [cursor=pointer]:
+              - /url: /search?sca_esv=e43a3ddc6f999d2a&udm=7&fbs=ABfTbFUgt-aXEFkBhPo84x72c1XoLHFs6TcISYM3FayWAWWA79YpAo9J0bSAl93sasSb-hgWXcTpckRyhh4upS9rSvub4dyk1nLaV8dDmdARd68ZpDyFhmZNCDcSYQlZrt_ec3KO2Avv9OhlzLtLwIrkxQeL0Fja9wZeIi1UA_NVXpTM3F5zF_C7nUVbwkN-JqZgSu_hcGVzDItQu8j5aVVxTkO8OH6naWlmVfXXp-DoGMaY7rQ6VZo&q=%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C&sa=X&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0QtKgLegQIDRAB
+              - generic [ref=e101]: 동영상
+          - listitem [ref=e102]:
+            - link "쇼핑" [ref=e103] [cursor=pointer]:
+              - /url: /search?sca_esv=e43a3ddc6f999d2a&udm=28&fbs=ABfTbFUgt-aXEFkBhPo84x72c1XoLHFs6TcISYM3FayWAWWA79YpAo9J0bSAl93sasSb-hgWXcTpckRyhh4upS9rSvub4dyk1nLaV8dDmdARd68ZpDyFhmZNCDcSYQlZrt_ec3KO2Avv9OhlzLtLwIrkxQeL0Fja9wZeIi1UA_NVXpTM3F5zF_C7nUVbwkN-JqZgSu_hcGVzDItQu8j5aVVxTkO8OH6naWlmVfXXp-DoGMaY7rQ6VZo&q=%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C&ved=1t:220175&ictx=111
+              - generic [ref=e105]: 쇼핑
+          - listitem [ref=e106]:
+            - link "짧은 동영상" [ref=e107] [cursor=pointer]:
+              - /url: /search?sca_esv=e43a3ddc6f999d2a&udm=39&fbs=ABfTbFUgt-aXEFkBhPo84x72c1XoLHFs6TcISYM3FayWAWWA79YpAo9J0bSAl93sasSb-hgWXcTpckRyhh4upS9rSvub4dyk1nLaV8dDmdARd68ZpDyFhmZNCDcSYQlZrt_ec3KO2Avv9OhlzLtLwIrkxQeL0Fja9wZeIi1UA_NVXpTM3F5zF_C7nUVbwkN-JqZgSu_hcGVzDItQu8j5aVVxTkO8OH6naWlmVfXXp-DoGMaY7rQ6VZo&q=%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C&sa=X&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Qs6gLegQICxAB
+              - generic [ref=e109]: 짧은 동영상
+          - listitem [ref=e110]:
+            - button "필터 더보기" [ref=e111] [cursor=pointer]:
+              - generic "필터 더보기" [ref=e112]:
+                - generic [ref=e113]:
+                  - generic [ref=e114]: 더보기
+                  - img [ref=e116]
+        - button "도구" [ref=e119] [cursor=pointer]:
+          - generic [ref=e121]:
+            - generic [ref=e122]: 도구
+            - img [ref=e124]
+    - heading "검색결과" [level=1] [ref=e126]
+    - generic [ref=e131]:
+      - main [ref=e132]:
+        - tabpanel [ref=e146]:
+          - generic [ref=e150]:
+            - generic [ref=e155]:
+              - generic [ref=e162]:
+                - button "사진 보기" [ref=e166] [cursor=pointer]:
+                  - generic [ref=e169]: 사진 보기
+                - generic [ref=e171]:
+                  - link [ref=e173] [cursor=pointer]:
+                    - /url: /maps/place/%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C/data=!4m2!3m1!1s0x0:0x1fe6eb6441046937?sa=X&ved=1t:2428&ictx=111
+                  - link "농협정보시스템 지도" [ref=e176] [cursor=pointer]:
+                    - /url: /maps/place/%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C/data=!4m2!3m1!1s0x0:0x1fe6eb6441046937?sa=X&ved=1t:2428&ictx=111
+                    - img "농협정보시스템 지도" [ref=e178]
+              - generic [ref=e182]:
+                - heading "농협정보시스템" [level=2] [ref=e185]
+                - generic [ref=e186]:
+                  - generic [ref=e188]:
+                    - text: "3.9"
+                    - img "별 5개 중 3.9개" [ref=e189]
+                    - button "Google 리뷰 37개" [ref=e194] [cursor=pointer]
+                    - text: 서울특별시의 통신 회사
+                  - button "농협정보시스템에 대한 옵션 더보기" [ref=e201] [cursor=pointer]:
+                    - img "농협정보시스템에 대한 옵션 더보기" [ref=e202]:
+                      - img [ref=e204]
+            - generic [ref=e209]:
+              - generic [ref=e218]:
+                - link "경로" [ref=e220]:
+                  - generic [ref=e221] [cursor=pointer]:
+                    - img [ref=e223]
+                    - generic [ref=e228]: 경로
+                - link "리뷰" [ref=e230] [cursor=pointer]:
+                  - /url: /search?sca_esv=e43a3ddc6f999d2a&si=APenkKnzv9m99ToiohAuzpadUwbOz34nZJ3j2Ukmo5XOUYWApjgLdFrVP2yfiF0LjzG_q3wNPUYnZhMQjgepHk5jumSz-wzC-7tazQIsyOaptXsidtDW2eatF_Cr9Qa90I9Y1Rm8oAjBUDXviwzAcOke0DlqazbyCQ%3D%3D&q=%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C+%EB%A6%AC%EB%B7%B0&sa=X&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Q0bkNegQIHxAF
+                  - generic [ref=e231]:
+                    - img [ref=e233]
+                    - generic [ref=e235]: 리뷰
+                - button "+3":
+                  - generic [ref=e237] [cursor=pointer]: "+3"
+              - separator [ref=e238]
+            - generic [ref=e242]:
+              - generic [ref=e244]:
+                - generic [ref=e246]:
+                  - generic [ref=e247]:
+                    - link "주소" [ref=e248] [cursor=pointer]:
+                      - /url: /search?sca_esv=e43a3ddc6f999d2a&q=%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%A3%BC%EC%86%8C&ludocid=2298783475639281975&sa=X&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Q6BN6BAgbEAI
+                    - text: ":"
+                  - text: 서울특별시 서초구 양재2동 매헌로 24
+                - generic [ref=e251]:
+                  - generic [ref=e252]: "전화번호:"
+                  - link "02-3497-2004번에 전화" [ref=e255] [cursor=pointer]:
+                    - /url: "#"
+                    - text: 02-3497-2004
+                - generic [ref=e256]:
+                  - generic [ref=e257]:
+                    - link "영업시간" [ref=e258] [cursor=pointer]:
+                      - /url: /search?sca_esv=e43a3ddc6f999d2a&q=%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%98%81%EC%97%85%EC%8B%9C%EA%B0%84&ludocid=2298783475639281975&sa=X&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Q6BN6BAgcEAI
+                    - text: ":"
+                  - button "영업 중 · 오후 6:00에 영업 종료" [ref=e260]:
+                    - generic [ref=e266]: 영업 중 · 오후 6:00에 영업 종료
+                - generic [ref=e270]:
+                  - generic [ref=e271]:
+                    - button "수정 제안하기" [ref=e274] [cursor=pointer]
+                    - text: ·
+                    - link "이 비즈니스의 소유주인가요?" [ref=e275] [cursor=pointer]:
+                      - /url: https://business.google.com/create?hl=ko&getstarted&authuser=0&fp=2298783475639281975&gmbsrc=kr-ko-et-ip-z-gmb-s-z-l~skp%7Cclaimbz%7Cu&ppsrc=GMBSI
+                  - generic [ref=e276]:
+                    - generic [ref=e277]: 누락된 정보 추가
+                    - link "웹사이트 추가" [ref=e278] [cursor=pointer]: 웹사이트 추가
+              - separator [ref=e279]
+            - generic [ref=e283]:
+              - heading "리뷰" [level=3] [ref=e286]
+              - generic [ref=e291]:
+                - generic [ref=e292]:
+                  - heading "Google 리뷰" [level=3] [ref=e293]
+                  - button "추가 정보" [ref=e298] [cursor=pointer]:
+                    - img [ref=e300]
+                  - generic [ref=e302]:
+                    - button "리뷰하기" [ref=e306] [cursor=pointer]:
+                      - generic [ref=e307]: 리뷰하기
+                    - link "사진 추가" [ref=e309] [cursor=pointer]:
+                      - /url: "#"
+                - generic [ref=e310]:
+                  - text: "3.9"
+                  - img "별 5개 중 3.9개" [ref=e311]
+                  - button "Google 리뷰 37개" [ref=e316] [cursor=pointer]
+            - generic [ref=e323]:
+              - heading "사이트링크가 있는 웹 검색결과" [level=2] [ref=e324]
+              - generic [ref=e325]:
+                - generic [ref=e329]:
+                  - generic [ref=e331]:
+                    - link "농협정보시스템 농협정보시스템 https://www.nonghyupit.com" [ref=e333] [cursor=pointer]:
+                      - /url: https://www.nonghyupit.com/
+                      - heading "농협정보시스템" [level=3] [ref=e334]
+                      - generic [ref=e340]:
+                        - generic [ref=e342]: 농협정보시스템
+                        - generic [ref=e344]: https://www.nonghyupit.com
+                    - button "검색결과에 관한 정보" [ref=e345] [cursor=pointer]:
+                      - img [ref=e348]
+                  - generic [ref=e352]:
+                    - text: 메시지 전송 서비스
+                    - emphasis [ref=e353]: 농협
+                    - text: 중앙회, nh
+                    - emphasis [ref=e354]: 농협
+                    - text: 은행, nh
+                    - emphasis [ref=e355]: 농협
+                    - text: 카드 외 범
+                    - emphasis [ref=e356]: 농협
+                    - text: 계열사의 메시지를 통합 전송하는 서비스 입니다. 케. 케이휘슬 당신의 소중한 제보가 더욱 청렴한 ...
+                - group "방문 기록 기반 맞춤형 추천" [ref=e357]:
+                  - rowgroup [ref=e358]:
+                    - row "농협마크 디지털 금융·경제·유통으로의 전환을 효과적으로 지원하고, 디지털 ..." [ref=e359]:
+                      - cell "농협마크 디지털 금융·경제·유통으로의 전환을 효과적으로 지원하고, 디지털 ..." [ref=e360]:
+                        - generic [ref=e366]:
+                          - heading "농협마크" [level=3] [ref=e367]:
+                            - link "농협마크" [ref=e368] [cursor=pointer]:
+                              - /url: https://www.nonghyupit.com/nonghyupit/4464/subview.do
+                              - text: 농협마크
+                          - generic [ref=e371]: 디지털 금융·경제·유통으로의 전환을 효과적으로 지원하고, 디지털 ...
+                    - row "본사 시스템구축 · ITO서비스 · IT서비스 · 솔루션 · 윤리경영 · 윤리경영 소 ..." [ref=e372]:
+                      - cell "본사 시스템구축 · ITO서비스 · IT서비스 · 솔루션 · 윤리경영 · 윤리경영 소 ..." [ref=e373]:
+                        - generic [ref=e379]:
+                          - heading "본사" [level=3] [ref=e380]:
+                            - link "본사" [ref=e381] [cursor=pointer]:
+                              - /url: https://www.nonghyupit.com/nonghyupit/4560/subview.do
+                              - text: 본사
+                          - generic [ref=e384]: 시스템구축 · ITO서비스 · IT서비스 · 솔루션 · 윤리경영 · 윤리경영 소 ...
+                    - row "대표이사 인사말 농협정보시스템은 IT 전문 기업으로 경제, 유통, 금융 등 다양한 분야 ..." [ref=e385]:
+                      - cell "대표이사 인사말 농협정보시스템은 IT 전문 기업으로 경제, 유통, 금융 등 다양한 분야 ..." [ref=e386]:
+                        - generic [ref=e392]:
+                          - heading "대표이사 인사말" [level=3] [ref=e393]:
+                            - link "대표이사 인사말" [ref=e394] [cursor=pointer]:
+                              - /url: https://www.nonghyupit.com/nonghyupit/4499/subview.do
+                              - text: 대표이사 인사말
+                          - generic [ref=e397]: 농협정보시스템은 IT 전문 기업으로 경제, 유통, 금융 등 다양한 분야 ...
+                    - row "IT서비스 다양한 산업에서 축적된 IT역량과 개발 경험을 바탕으로, 농협에 꼭 맞 ..." [ref=e398]:
+                      - cell "IT서비스 다양한 산업에서 축적된 IT역량과 개발 경험을 바탕으로, 농협에 꼭 맞 ..." [ref=e399]:
+                        - generic [ref=e405]:
+                          - heading "IT서비스" [level=3] [ref=e406]:
+                            - link "IT서비스" [ref=e407] [cursor=pointer]:
+                              - /url: https://www.nonghyupit.com/nonghyupit/4570/subview.do
+                              - text: IT서비스
+                          - generic [ref=e410]: 다양한 산업에서 축적된 IT역량과 개발 경험을 바탕으로, 농협에 꼭 맞 ...
+                    - row "nonghyupit.com 검색결과 더보기 »" [ref=e412]:
+                      - cell "nonghyupit.com 검색결과 더보기 »" [ref=e413]:
+                        - link "nonghyupit.com 검색결과 더보기 »" [ref=e415] [cursor=pointer]:
+                          - /url: /search?q=%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C+site:nonghyupit.com&sca_esv=e43a3ddc6f999d2a&sa=X&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0QrAN6BAgwEAE
+            - generic [ref=e423]:
+              - generic [ref=e426]:
+                - link "농협정보시스템 나무위키 https://namu.wiki › 농협정보시스템" [ref=e428] [cursor=pointer]:
+                  - /url: https://namu.wiki/w/%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C
+                  - heading "농협정보시스템" [level=3] [ref=e429]
+                  - generic [ref=e435]:
+                    - generic [ref=e437]: 나무위키
+                    - generic [ref=e439]: https://namu.wiki › 농협정보시스템
+                - button "검색결과에 관한 정보" [ref=e440] [cursor=pointer]:
+                  - img [ref=e443]
+              - generic [ref=e447]:
+                - emphasis [ref=e448]: 농협
+                - text: 중앙회, 지역
+                - emphasis [ref=e449]: 농협
+                - text: ","
+                - emphasis [ref=e450]: 농협
+                - text: 계열사, 농림 수산 관련 기관, 시중 금융기관 등의
+                - emphasis [ref=e451]: 시스템
+                - text: 개발,
+                - emphasis [ref=e452]: 시스템
+                - text: 유지 보수 사업을 영위하는
+                - emphasis [ref=e453]: 농협
+                - text: 중앙회의 자회사.
+            - generic [ref=e461]:
+              - generic [ref=e464]:
+                - link "로그인 - NH농협 교육정보시스템 NH농협 교육정보시스템 https://hrd.nonghyup.com › eslg1010" [ref=e466] [cursor=pointer]:
+                  - /url: https://hrd.nonghyup.com/lg/eslg1010.do
+                  - heading "로그인 - NH농협 교육정보시스템" [level=3] [ref=e467]
+                  - generic [ref=e473]:
+                    - generic [ref=e475]: NH농협 교육정보시스템
+                    - generic [ref=e477]: https://hrd.nonghyup.com › eslg1010
+                - button "검색결과에 관한 정보" [ref=e478] [cursor=pointer]:
+                  - img [ref=e481]
+              - generic [ref=e485]:
+                - emphasis [ref=e486]: 다양한 프로그램을 제공
+                - text: 합니다. 로그인. 개인번호 저장. 비밀번호를 잊으셨거나 교육정보시스템에 최초 접속 시 임시비밀번호 발급을 통해 로그인이 가능 ...
+            - generic [ref=e494]:
+              - generic [ref=e497]:
+                - link "농협정보시스템 채용사이트 intojob.co.kr https://dware.intojob.co.kr › nonghyupit" [ref=e499] [cursor=pointer]:
+                  - /url: https://dware.intojob.co.kr/nonghyupit.html
+                  - heading "농협정보시스템 채용사이트" [level=3] [ref=e500]
+                  - generic [ref=e502]:
+                    - img [ref=e507]
+                    - generic [ref=e509]:
+                      - generic [ref=e511]: intojob.co.kr
+                      - generic [ref=e513]: https://dware.intojob.co.kr › nonghyupit
+                - button "검색결과에 관한 정보" [ref=e514] [cursor=pointer]:
+                  - img [ref=e517]
+              - generic [ref=e521]:
+                - text: 디지털 농협, 당신이 중심입니다. · 신입 · 경력0; 계약직0. 채용공고 바로가기.
+                - emphasis [ref=e522]: 농협정보시스템
+                - text: . 함께 성장하며, 농협을 이끌어갈 인재를 기다 ...
+            - generic [ref=e530]:
+              - generic [ref=e533]:
+                - link "(주)농협정보시스템 취업 합격 스펙 잡코리아 https://www.jobkorea.co.kr › company › PassAvgSpec" [ref=e535] [cursor=pointer]:
+                  - /url: https://www.jobkorea.co.kr/company/1882267/PassAvgSpec
+                  - heading "(주)농협정보시스템 취업 합격 스펙" [level=3] [ref=e536]
+                  - generic [ref=e542]:
+                    - generic [ref=e544]: 잡코리아
+                    - generic [ref=e546]: https://www.jobkorea.co.kr › company › PassAvgSpec
+                - button "검색결과에 관한 정보" [ref=e547] [cursor=pointer]:
+                  - img [ref=e550]
+              - generic [ref=e554]:
+                - emphasis [ref=e555]: 합격스펙 상세
+                - text: · 학업성취도 7.8 · 외국어능력 7.7 · 전문능력 7.3 · 대외활동경험 1.5. 스펙지수. 255 스펙지수 설명보기. 기업스펙 255; 개인최대 527; 개인 ...
+            - generic [ref=e563]:
+              - generic [ref=e566]:
+                - link "Google Play의 (주)농협정보시스템 개발자 Android 앱 Google Play https://play.google.com › store › apps › developer › id=(..." [ref=e568] [cursor=pointer]:
+                  - /url: https://play.google.com/store/apps/developer?id=%28%EC%A3%BC%29%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C&hl=ko
+                  - heading "Google Play의 (주)농협정보시스템 개발자 Android 앱" [level=3] [ref=e569]
+                  - generic [ref=e575]:
+                    - generic [ref=e577]: Google Play
+                    - generic [ref=e579]: https://play.google.com › store › apps › developer › id=(...
+                - button "검색결과에 관한 정보" [ref=e580] [cursor=pointer]:
+                  - img [ref=e583]
+              - generic [ref=e587]:
+                - emphasis [ref=e588]: Google Play의 (주)농협정보시스템 개발자 Android 앱
+                - text: . 게임 · 앱 · 영화/TV · 도서 · 키즈 ... (주)농협정보시스템. 스크린샷 이미지. 썸네일 이미지. 위드팜업(농가경영 ...
+            - generic [ref=e596]:
+              - generic [ref=e599]:
+                - link "(주)농협정보시스템 2026년 기업정보 | 기업리뷰 262건, 3.1 ... 잡플래닛 https://www.jobplanet.co.kr › (주)농협정보시스템" [ref=e601] [cursor=pointer]:
+                  - /url: https://www.jobplanet.co.kr/companies/90389/reviews/%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C
+                  - heading "(주)농협정보시스템 2026년 기업정보 | 기업리뷰 262건, 3.1 ..." [level=3] [ref=e602]
+                  - generic [ref=e608]:
+                    - generic [ref=e610]: 잡플래닛
+                    - generic [ref=e612]: https://www.jobplanet.co.kr › (주)농협정보시스템
+                - button "검색결과에 관한 정보" [ref=e613] [cursor=pointer]:
+                  - img [ref=e616]
+              - generic [ref=e620]:
+                - text: (
+                - emphasis [ref=e621]: 주)농협정보시스템 기업정보
+                - text: "- 장단점 키워드: 금융, 동종, 수준 | 기업리뷰: 전대미문 최악의 경영진 및 경영기획조직 무능한 회사 | (주)농협정보시스템의 관련 ..."
+            - generic [ref=e629]:
+              - generic [ref=e632]:
+                - link "[농협정보시스템] 2025년 상반기 신규직 채용 공고 링커리어 https://linkareer.com › activity" [ref=e634] [cursor=pointer]:
+                  - /url: https://linkareer.com/activity/243021
+                  - heading "[농협정보시스템] 2025년 상반기 신규직 채용 공고" [level=3] [ref=e635]
+                  - generic [ref=e641]:
+                    - generic [ref=e643]: 링커리어
+                    - generic [ref=e645]: https://linkareer.com › activity
+                - button "검색결과에 관한 정보" [ref=e646] [cursor=pointer]:
+                  - img [ref=e649]
+              - generic [ref=e652]:
+                - generic [ref=e653]: 2025. 5. 26. —
+                - generic [ref=e654]:
+                  - text: "["
+                  - emphasis [ref=e655]: 농협정보시스템
+                  - text: "] 2025년 상반기 신규직 채용 공고합니다. 모집인원은 0명이며 전체, 백엔드/서버개발 분야의 인재들은 지원해주세요!"
+            - generic [ref=e663]:
+              - heading "관련 검색어" [level=2] [ref=e665]
+              - generic [ref=e667]:
+                - generic [ref=e668]:
+                  - link "농협정보시스템 채용" [ref=e672] [cursor=pointer]:
+                    - /url: /search?sca_esv=e43a3ddc6f999d2a&q=%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%B1%84%EC%9A%A9&sa=X&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Q1QJ6BAhZEAE
+                    - generic [ref=e673]:
+                      - generic [ref=e678]: 농협정보시스템 채용
+                      - img [ref=e682]
+                  - link "농협정보시스템 연봉" [ref=e687] [cursor=pointer]:
+                    - /url: /search?sca_esv=e43a3ddc6f999d2a&q=%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%97%B0%EB%B4%89&sa=X&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Q1QJ6BAhrEAE
+                    - generic [ref=e688]:
+                      - generic [ref=e693]: 농협정보시스템 연봉
+                      - img [ref=e697]
+                  - link "농협 정보 시스템 후기" [ref=e702] [cursor=pointer]:
+                    - /url: /search?sca_esv=e43a3ddc6f999d2a&q=%EB%86%8D%ED%98%91+%EC%A0%95%EB%B3%B4+%EC%8B%9C%EC%8A%A4%ED%85%9C+%ED%9B%84%EA%B8%B0&sa=X&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Q1QJ6BAhqEAE
+                    - generic [ref=e703]:
+                      - generic [ref=e708]: 농협 정보 시스템 후기
+                      - img [ref=e712]
+                  - link "NH 교육정보시스템" [ref=e717] [cursor=pointer]:
+                    - /url: /search?sca_esv=e43a3ddc6f999d2a&q=NH+%EA%B5%90%EC%9C%A1%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C&sa=X&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Q1QJ6BAhpEAE
+                    - generic [ref=e718]:
+                      - generic [ref=e723]: NH 교육정보시스템
+                      - img [ref=e727]
+                - generic [ref=e729]:
+                  - link "농협 정보 시스템 개발" [ref=e733] [cursor=pointer]:
+                    - /url: /search?sca_esv=e43a3ddc6f999d2a&q=%EB%86%8D%ED%98%91+%EC%A0%95%EB%B3%B4+%EC%8B%9C%EC%8A%A4%ED%85%9C+%EA%B0%9C%EB%B0%9C&sa=X&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Q1QJ6BAhoEAE
+                    - generic [ref=e734]:
+                      - generic [ref=e739]: 농협 정보 시스템 개발
+                      - img [ref=e743]
+                  - link "농협 정보 시스템 입찰공고" [ref=e748] [cursor=pointer]:
+                    - /url: /search?sca_esv=e43a3ddc6f999d2a&q=%EB%86%8D%ED%98%91+%EC%A0%95%EB%B3%B4+%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%9E%85%EC%B0%B0%EA%B3%B5%EA%B3%A0&sa=X&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Q1QJ6BAhjEAE
+                    - generic [ref=e749]:
+                      - generic [ref=e754]: 농협 정보 시스템 입찰공고
+                      - img [ref=e758]
+                  - link "농협 정보 시스템 it" [ref=e763] [cursor=pointer]:
+                    - /url: /search?sca_esv=e43a3ddc6f999d2a&q=%EB%86%8D%ED%98%91+%EC%A0%95%EB%B3%B4+%EC%8B%9C%EC%8A%A4%ED%85%9C+it&sa=X&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Q1QJ6BAhfEAE
+                    - generic [ref=e764]:
+                      - generic [ref=e769]: 농협 정보 시스템 it
+                      - img [ref=e773]
+                  - link "농협인터넷뱅킹 홈페이지" [ref=e778] [cursor=pointer]:
+                    - /url: /search?sca_esv=e43a3ddc6f999d2a&q=%EB%86%8D%ED%98%91%EC%9D%B8%ED%84%B0%EB%84%B7%EB%B1%85%ED%82%B9+%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80&sa=X&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Q1QJ6BAhdEAE
+                    - generic [ref=e779]:
+                      - generic [ref=e784]: 농협인터넷뱅킹 홈페이지
+                      - img [ref=e788]
+        - navigation [ref=e792]:
+          - heading "페이지 탐색" [level=1] [ref=e793]
+          - text: "1"
+          - link "Page 2" [ref=e796] [cursor=pointer]:
+            - /url: /search?q=%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C&sca_esv=e43a3ddc6f999d2a&ei=5WU7aonIG5Wjvr0Pstiw6QY&start=10&sa=N&sstk=AU9db-BrZM_o0dtOMvYFgsLiqwd9dZOSFrxlOJ3jnpKAlkGVHqoQXmkQtZiB9gomm9BRNuluRxw8CFDXn-qdgrOxiKGaoalkxlL9tg&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Q8tMDegQIShAE
+            - text: "2"
+          - link "Page 3" [ref=e798] [cursor=pointer]:
+            - /url: /search?q=%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C&sca_esv=e43a3ddc6f999d2a&ei=5WU7aonIG5Wjvr0Pstiw6QY&start=20&sa=N&sstk=AU9db-BrZM_o0dtOMvYFgsLiqwd9dZOSFrxlOJ3jnpKAlkGVHqoQXmkQtZiB9gomm9BRNuluRxw8CFDXn-qdgrOxiKGaoalkxlL9tg&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Q8tMDegQIShAG
+            - text: "3"
+          - link "Page 4" [ref=e800] [cursor=pointer]:
+            - /url: /search?q=%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C&sca_esv=e43a3ddc6f999d2a&ei=5WU7aonIG5Wjvr0Pstiw6QY&start=30&sa=N&sstk=AU9db-BrZM_o0dtOMvYFgsLiqwd9dZOSFrxlOJ3jnpKAlkGVHqoQXmkQtZiB9gomm9BRNuluRxw8CFDXn-qdgrOxiKGaoalkxlL9tg&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Q8tMDegQIShAI
+            - text: "4"
+          - link "Page 5" [ref=e802] [cursor=pointer]:
+            - /url: /search?q=%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C&sca_esv=e43a3ddc6f999d2a&ei=5WU7aonIG5Wjvr0Pstiw6QY&start=40&sa=N&sstk=AU9db-BrZM_o0dtOMvYFgsLiqwd9dZOSFrxlOJ3jnpKAlkGVHqoQXmkQtZiB9gomm9BRNuluRxw8CFDXn-qdgrOxiKGaoalkxlL9tg&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Q8tMDegQIShAK
+            - text: "5"
+          - link "Page 6" [ref=e804] [cursor=pointer]:
+            - /url: /search?q=%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C&sca_esv=e43a3ddc6f999d2a&ei=5WU7aonIG5Wjvr0Pstiw6QY&start=50&sa=N&sstk=AU9db-BrZM_o0dtOMvYFgsLiqwd9dZOSFrxlOJ3jnpKAlkGVHqoQXmkQtZiB9gomm9BRNuluRxw8CFDXn-qdgrOxiKGaoalkxlL9tg&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Q8tMDegQIShAM
+            - text: "6"
+          - link "Page 7" [ref=e806] [cursor=pointer]:
+            - /url: /search?q=%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C&sca_esv=e43a3ddc6f999d2a&ei=5WU7aonIG5Wjvr0Pstiw6QY&start=60&sa=N&sstk=AU9db-BrZM_o0dtOMvYFgsLiqwd9dZOSFrxlOJ3jnpKAlkGVHqoQXmkQtZiB9gomm9BRNuluRxw8CFDXn-qdgrOxiKGaoalkxlL9tg&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Q8tMDegQIShAO
+            - text: "7"
+          - link "Page 8" [ref=e808] [cursor=pointer]:
+            - /url: /search?q=%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C&sca_esv=e43a3ddc6f999d2a&ei=5WU7aonIG5Wjvr0Pstiw6QY&start=70&sa=N&sstk=AU9db-BrZM_o0dtOMvYFgsLiqwd9dZOSFrxlOJ3jnpKAlkGVHqoQXmkQtZiB9gomm9BRNuluRxw8CFDXn-qdgrOxiKGaoalkxlL9tg&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Q8tMDegQIShAQ
+            - text: "8"
+          - link "Page 9" [ref=e810] [cursor=pointer]:
+            - /url: /search?q=%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C&sca_esv=e43a3ddc6f999d2a&ei=5WU7aonIG5Wjvr0Pstiw6QY&start=80&sa=N&sstk=AU9db-BrZM_o0dtOMvYFgsLiqwd9dZOSFrxlOJ3jnpKAlkGVHqoQXmkQtZiB9gomm9BRNuluRxw8CFDXn-qdgrOxiKGaoalkxlL9tg&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Q8tMDegQIShAS
+            - text: "9"
+          - link "Page 10" [ref=e812] [cursor=pointer]:
+            - /url: /search?q=%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C&sca_esv=e43a3ddc6f999d2a&ei=5WU7aonIG5Wjvr0Pstiw6QY&start=90&sa=N&sstk=AU9db-BrZM_o0dtOMvYFgsLiqwd9dZOSFrxlOJ3jnpKAlkGVHqoQXmkQtZiB9gomm9BRNuluRxw8CFDXn-qdgrOxiKGaoalkxlL9tg&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Q8tMDegQIShAU
+            - text: "10"
+          - heading "다음" [level=2] [ref=e814]:
+            - link "다음" [ref=e815] [cursor=pointer]:
+              - /url: /search?q=%EB%86%8D%ED%98%91%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C&sca_esv=e43a3ddc6f999d2a&ei=5WU7aonIG5Wjvr0Pstiw6QY&start=10&sa=N&sstk=AU9db-BrZM_o0dtOMvYFgsLiqwd9dZOSFrxlOJ3jnpKAlkGVHqoQXmkQtZiB9gomm9BRNuluRxw8CFDXn-qdgrOxiKGaoalkxlL9tg&ved=2ahUKEwjJzsG8jZ-VAxWVka8BHTIsLG0Q8NMDegQIShAW
+              - generic [ref=e817]: 다음
+        - navigation
+      - complementary "보완 검색결과" [ref=e818]:
+        - heading "보완 검색결과" [level=2] [ref=e819]
+    - contentinfo [ref=e820]:
+      - heading "바닥글 링크" [level=1] [ref=e821]
+      - generic [ref=e825]:
+        - generic [ref=e827]:
+          - text: 대한민국
+          - generic [ref=e829]:
+            - button "양재1동 서울특별시 서초구 - IP 주소 기반" [ref=e831] [cursor=pointer]:
+              - generic [ref=e832]: 양재1동 서울특별시 서초구
+              - generic [ref=e834]:
+                - text: "-"
+                - generic [ref=e835]: IP 주소 기반
+            - text: "-"
+            - button "위치 업데이트" [ref=e837] [cursor=pointer]: 위치 업데이트
+        - generic [ref=e840]:
+          - link "도움말" [ref=e841] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=ko&fg=1
+          - link "의견 보내기" [ref=e842] [cursor=pointer]:
+            - /url: "#"
+          - link "개인정보처리방침" [ref=e843] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=ko&fg=1
+          - link "약관" [ref=e844] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=ko&fg=1
