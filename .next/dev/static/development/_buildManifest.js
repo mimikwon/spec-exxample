@@ -1,4 +1,10 @@
 self.__BUILD_MANIFEST = {
+  "/": [
+    "static/chunks/pages/index.js"
+  ],
+  "/admin": [
+    "static/chunks/pages/admin.js"
+  ],
   "/evaluate": [
     "static/chunks/pages/evaluate.js"
   ],

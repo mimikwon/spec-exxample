@@ -1,6 +1,9 @@
 {
+  "/": "pages/index.js",
   "/_app": "pages/_app.js",
   "/_document": "pages/_document.js",
+  "/admin": "pages/admin.js",
+  "/api/admin/dashboard": "pages/api/admin/dashboard.js",
   "/api/evaluation-items": "pages/api/evaluation-items.js",
   "/evaluate": "pages/evaluate.js"
 }
